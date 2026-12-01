@@ -149,7 +149,7 @@
 - [The Dollar’s Inflation Export Machine – And Why an INR Crypto Stablecoin Might Be India’s Lifeline](./economics/dollar-appreciation.md)
 - [Pollution and Employment Need Not Be Mutually Exclusive](./economics/pollution-and-employment.md)
 - [Understaning Central Bank Digital Currency](./economics/digital_bank_currency.md)
-- [Life Cycle Assessment (LCA) of Maize-Based Ethanol Production in India](./economics/ethanol/lca-for-ethanol.md)
+- [Paying Producers by Consensus or Paying Customers by Consensus](./economics/paying_customer_or_paying_producers.md)
 
 # Health
 - [Is Ayushman Bharat merely a gimmick?](./health/ayushman-bharat/ayushman-bharat.md)
